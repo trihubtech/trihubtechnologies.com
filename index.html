@@ -277,6 +277,19 @@
       },
       {
         "@type": "SoftwareApplication",
+        "@id": "https://trihubtechnologies.com/#trihubbooking",
+        "name": "TriHub Booking",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "softwareVersion": "1.0",
+        "description": "WhatsApp-first appointment booking link, shop discovery directory, printable counter QR, and instant customer receipt platform for salons, clinics, tutors, and local service shops.",
+        "url": "https://slots.trihubtechnologies.com",
+        "publisher": {
+          "@id": "https://trihubtechnologies.com/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
         "@id": "https://trihubtechnologies.com/#trihubcrm",
         "name": "TriHub CRM",
         "applicationCategory": "BusinessApplication",
@@ -1086,10 +1099,13 @@
       background: #fff;
       border: 2px solid var(--blue-pale);
       border-radius: var(--radius-lg);
-      padding: 32px;
+      padding: 26px;
       box-shadow: var(--shadow-md);
       transition: var(--transition);
       height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
     .product-hero-card:hover {
@@ -2242,11 +2258,14 @@
             <a href="#services" class="btn-primary-custom">
               <i class="fas fa-rocket" aria-hidden="true"></i> Explore Services
             </a>
+            <a href="https://pay.trihubtechnologies.com" target="_blank" rel="noopener" class="btn-outline-custom" style="border-color:var(--green);color:var(--green-dark);font-weight:700;">
+              <i class="fas fa-bolt" style="color:var(--green)"></i> TriHubPay App <span class="badge bg-success text-white ms-1" style="font-size:0.65rem;">Live Now</span>
+            </a>
+            <a href="https://slots.trihubtechnologies.com" target="_blank" rel="noopener" class="btn-outline-custom" style="border-color:#059669;color:#065f46;font-weight:700;">
+              <i class="fas fa-calendar-check" style="color:#059669"></i> TriHub Booking <span class="badge bg-success text-white ms-1" style="font-size:0.65rem;">Live Now</span>
+            </a>
             <a href="#products" class="btn-outline-custom">
               <i class="fas fa-database text-primary"></i> TriHub CRM <span class="badge bg-warning text-dark ms-1" style="font-size:0.65rem;">In Dev</span>
-            </a>
-            <a href="https://pay.trihubtechnologies.com" target="_blank" class="btn-outline-custom" style="border-color:var(--green);color:var(--green-dark);font-weight:700;">
-              <i class="fas fa-bolt" style="color:var(--green)"></i> TriHubPay App <span class="badge bg-success text-white ms-1" style="font-size:0.65rem;">Live Now</span>
             </a>
             <a href="#contact" class="btn-outline-custom">
               <i class="fas fa-paper-plane" aria-hidden="true"></i> Contact Us
@@ -2463,7 +2482,7 @@
                 <strong>&bull; Core Stacks:</strong> React, Node.js, Python, Flutter, AWS Cloud
               </div>
               <div class="col-sm-6">
-                <strong>&bull; Flagship Products:</strong> TriHubPay (Fintech Switch) &bull; TriHub CRM (In Dev)
+                <strong>&bull; Flagship Products:</strong> TriHubPay (Live) &bull; TriHub Booking (Live) &bull; TriHub CRM (In Dev)
               </div>
             </div>
           </div>
@@ -2656,100 +2675,149 @@
           Enterprise <span>Products Built by TriHub</span>
         </h2>
         <p class="section-sub mx-auto">
-          Explore our proprietary platforms engineered to automate operations, manage billing, and power multi-service fintech networks.
+          Explore our proprietary platforms engineered to power multi-service fintech networks, WhatsApp-first shop appointments, and smart retail billing.
         </p>
       </div>
 
-      <!-- Two Product Showcase Cards -->
-      <div class="row g-4 mb-5">
-        <!-- Product 1: TriHub Billing CRM -->
-        <div class="col-lg-6" data-aos="fade-right">
-          <div class="product-hero-card">
-            <div class="d-flex align-items-center justify-content-between mb-3">
-              <span class="badge bg-primary" style="font-size:0.75rem;padding:6px 12px;">SaaS Product</span>
-              <span class="badge bg-warning-subtle text-dark border border-warning-subtle fw-semibold px-2.5 py-1.5"><i class="fas fa-hammer me-1 text-warning"></i> Under Development</span>
-            </div>
-            <h3 style="font-size:1.4rem;font-weight:800;color:var(--black);margin-bottom:8px;">
-              TriHub Billing <span style="color:var(--royal-blue)">CRM Software</span>
-            </h3>
-            <p style="font-size:0.9rem;color:var(--gray);line-height:1.6;margin-bottom:20px;">
-              The all-in-one smart billing, inventory management, vendor tracking, and team collaboration software designed specifically for retail, distribution, and commercial businesses.
-            </p>
-            <div class="row g-2 mb-4 font-monospace" style="font-size:0.8rem;">
-              <div class="col-6"><i class="fas fa-check text-primary me-1"></i> GST/Non-GST Invoices</div>
-              <div class="col-6"><i class="fas fa-check text-primary me-1"></i> Live Stock Inventory</div>
-              <div class="col-6"><i class="fas fa-check text-primary me-1"></i> Vendor & Customer Ledgers</div>
-              <div class="col-6"><i class="fas fa-check text-primary me-1"></i> 7 Detailed P&L Reports</div>
-            </div>
-            <div class="d-flex flex-column gap-2">
-              <button type="button" class="btn btn-light border w-100 py-3 rounded-pill fw-bold text-secondary" style="background:#f1f5f9;border-color:#cbd5e1;cursor:not-allowed;" disabled>
-                <i class="fas fa-tools me-2 text-warning"></i> In Development — Launching Soon
-              </button>
-              <div class="text-center">
-                <a href="#contact" class="text-decoration-none text-muted" style="font-size:0.8rem;">
-                  <i class="fas fa-bell me-1 text-primary"></i> Interested in early access? Join waitlist →
-                </a>
+      <!-- Three Product Showcase Cards -->
+      <div class="row g-4 mb-5 align-items-stretch">
+        <!-- Product 1: TriHubPay Fintech Portal -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="product-hero-card" style="border-color:#86efac; box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);">
+            <div>
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-3 flex-wrap">
+                <span class="badge bg-success" style="font-size:0.72rem;padding:5px 10px;"><i class="fab fa-android me-1"></i> Mobile App &amp; Web</span>
+                <span class="badge bg-success-subtle text-success border border-success fw-bold px-2 py-1" style="font-size:0.7rem;"><i class="fas fa-check-circle me-1"></i> Live &amp; Active</span>
               </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Product 2: TriHubPay Fintech Portal -->
-          <div class="col-lg-6" data-aos="fade-left">
-            <div class="product-hero-card" style="border-color:#86efac; box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.15);">
-              <div class="d-flex align-items-center justify-content-between mb-3">
-                <span class="badge bg-success" style="font-size:0.75rem;padding:6px 12px;"><i class="fab fa-android me-1"></i> Mobile App &amp; Web</span>
-                <span class="badge bg-success-subtle text-success border border-success fw-bold px-2.5 py-1.5"><i class="fas fa-check-circle me-1"></i> Live &amp; Active • Download Now</span>
-              </div>
-              <h3 style="font-size:1.4rem;font-weight:800;color:var(--black);margin-bottom:8px;">
-                TriHub<span style="color:var(--green)">Pay</span> Multi-Recharge Platform
+              <h3 style="font-size:1.28rem;font-weight:800;color:var(--black);margin-bottom:8px;">
+                TriHub<span style="color:var(--green)">Pay</span> Multi-Recharge
               </h3>
-              <p style="font-size:0.9rem;color:var(--gray);line-height:1.6;margin-bottom:20px;">
-                Next-generation B2B telecom recharge and utility bill payment switch for retail stores and shop owners. 0.8s superfast recharges, highest pass-down commissions, and Bluetooth thermal receipts.
+              <p style="font-size:0.87rem;color:var(--gray);line-height:1.6;margin-bottom:16px;">
+                B2B telecom recharge and utility bill payment platform for retail stores and shop owners. Fast 0.8s recharges, high pass-down commissions, and Bluetooth thermal receipts.
               </p>
-              <div class="row g-2 mb-4 font-monospace" style="font-size:0.8rem;">
+              <div class="row g-2 mb-4 font-monospace" style="font-size:0.76rem;">
                 <div class="col-6"><i class="fas fa-check text-success me-1"></i> Jio, Airtel, Vi, BSNL</div>
                 <div class="col-6"><i class="fas fa-check text-success me-1"></i> DTH &amp; Bill Payments</div>
                 <div class="col-6"><i class="fas fa-check text-success me-1"></i> Instant UPI Top-up</div>
                 <div class="col-6"><i class="fas fa-check text-success me-1"></i> Thermal Slips (58/80mm)</div>
               </div>
-              <div class="d-flex flex-column gap-2">
-                <a href="https://pay.trihubtechnologies.com" target="_blank" class="btn btn-success w-100 py-3 rounded-pill fw-bold shadow-sm d-flex align-items-center justify-content-center gap-2" style="font-size:0.95rem; background:linear-gradient(135deg, #10b981 0%, #059669 100%);">
-                  <i class="fas fa-mobile-screen-button fa-lg"></i> Launch TriHubPay App (Add to Home Screen)
+            </div>
+            <div class="d-flex flex-column gap-2">
+              <a href="https://pay.trihubtechnologies.com" target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 py-2.5 rounded-pill fw-bold shadow-sm d-flex align-items-center justify-content-center gap-2" style="font-size:0.88rem; background:linear-gradient(135deg, #10b981 0%, #059669 100%);">
+                <i class="fas fa-mobile-screen-button"></i> Launch TriHubPay App
+              </a>
+              <div class="d-flex gap-2">
+                <a href="https://pay.trihubtechnologies.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-success w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.78rem;">
+                  <i class="fas fa-globe me-1"></i> Web Portal
                 </a>
-                <div class="d-flex gap-2">
-                  <a href="https://pay.trihubtechnologies.com" target="_blank" class="btn btn-outline-success w-50 py-2 rounded-pill fw-semibold" style="font-size:0.85rem;">
-                    <i class="fas fa-globe me-1"></i> Open Web Portal
-                  </a>
-                  <a href="ad.html" class="btn btn-outline-primary w-50 py-2 rounded-pill fw-semibold" style="font-size:0.85rem;">
-                    <i class="fas fa-bullhorn me-1"></i> View Digital Ad
-                  </a>
-                </div>
-                <div class="d-flex gap-2">
-                  <a href="https://pay.trihubtechnologies.com/guide-en.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary w-50 py-2 rounded-pill fw-semibold" style="font-size:0.82rem;">
-                    <i class="fas fa-book-open me-1 text-primary"></i> User Guide (EN)
-                  </a>
-                  <a href="https://pay.trihubtechnologies.com/guide-ta.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary w-50 py-2 rounded-pill fw-semibold" style="font-size:0.82rem;">
-                    <i class="fas fa-language me-1 text-success"></i> தமிழ் வழிகாட்டி
-                  </a>
-                </div>
-                <div class="d-flex gap-2">
-                  <a href="https://youtu.be/QJ0e0Lu0AZs" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-50 py-2 rounded-pill fw-semibold" style="font-size:0.82rem;">
-                    <i class="fab fa-youtube me-1"></i> Video Demo (EN)
-                  </a>
-                  <a href="https://youtu.be/OuVVnXfzcGc" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-50 py-2 rounded-pill fw-semibold" style="font-size:0.82rem;">
-                    <i class="fab fa-youtube me-1"></i> தமிழ் வீடியோ
-                  </a>
-                </div>
-                <div class="text-center mt-1">
-                  <a href="https://wa.me/916374569225?text=Hello%20TriHubPay%2C%20I%20want%20to%20register%20as%20a%20retailer" target="_blank" class="text-decoration-none" style="font-size:0.82rem; color:var(--royal-blue); font-weight:600;">
-                    <i class="fab fa-whatsapp text-success me-1"></i> Retailer / Distributor Onboarding (+91 63745 69225) &rarr;
-                  </a>
-                </div>
+                <a href="ad.html" class="btn btn-outline-primary w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.78rem;">
+                  <i class="fas fa-bullhorn me-1"></i> Digital Ad
+                </a>
+              </div>
+              <div class="d-flex gap-2">
+                <a href="https://pay.trihubtechnologies.com/guide-en.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.76rem;">
+                  <i class="fas fa-book-open me-1 text-primary"></i> Guide (EN)
+                </a>
+                <a href="https://pay.trihubtechnologies.com/guide-ta.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.76rem;">
+                  <i class="fas fa-language me-1 text-success"></i> தமிழ் வழிகாட்டி
+                </a>
+              </div>
+              <div class="d-flex gap-2">
+                <a href="https://youtu.be/QJ0e0Lu0AZs" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.76rem;">
+                  <i class="fab fa-youtube me-1"></i> Demo (EN)
+                </a>
+                <a href="https://youtu.be/OuVVnXfzcGc" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.76rem;">
+                  <i class="fab fa-youtube me-1"></i> தமிழ் வீடியோ
+                </a>
+              </div>
+              <div class="text-center mt-1">
+                <a href="https://wa.me/916374569225?text=Hello%20TriHubPay%2C%20I%20want%20to%20register%20as%20a%20retailer" target="_blank" rel="noopener noreferrer" class="text-decoration-none" style="font-size:0.78rem; color:var(--royal-blue); font-weight:600;">
+                  <i class="fab fa-whatsapp text-success me-1"></i> Retailer Onboarding (+91 63745 69225) &rarr;
+                </a>
               </div>
             </div>
           </div>
         </div>
+
+        <!-- Product 2: TriHub Booking -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="80">
+          <div class="product-hero-card" style="border-color:#6ee7b7; box-shadow: 0 10px 25px -5px rgba(5, 150, 105, 0.14);">
+            <div>
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-3 flex-wrap">
+                <span class="badge" style="background:#059669;color:#fff;font-size:0.72rem;padding:5px 10px;"><i class="fas fa-calendar-check me-1"></i> Booking App &amp; Web</span>
+                <span class="badge bg-success-subtle text-success border border-success fw-bold px-2 py-1" style="font-size:0.7rem;"><i class="fas fa-check-circle me-1"></i> Live &amp; Active</span>
+              </div>
+              <h3 style="font-size:1.28rem;font-weight:800;color:var(--black);margin-bottom:8px;">
+                TriHub <span style="color:#059669">Booking</span> Platform
+              </h3>
+              <p style="font-size:0.87rem;color:var(--gray);line-height:1.6;margin-bottom:16px;">
+                WhatsApp-first appointment booking link and nearby shop finder for salons, clinics, tutors, and local service shops. Easy 3-tap booking with zero commission fees.
+              </p>
+              <div class="row g-2 mb-4 font-monospace" style="font-size:0.76rem;">
+                <div class="col-6"><i class="fas fa-check text-success me-1"></i> Custom WhatsApp Link</div>
+                <div class="col-6"><i class="fas fa-check text-success me-1"></i> English &amp; தமிழ் UI</div>
+                <div class="col-6"><i class="fas fa-check text-success me-1"></i> Photos &amp; Near-Me GPS</div>
+                <div class="col-6"><i class="fas fa-check text-success me-1"></i> Counter QR &amp; Receipts</div>
+              </div>
+            </div>
+            <div class="d-flex flex-column gap-2">
+              <a href="https://slots.trihubtechnologies.com" target="_blank" rel="noopener noreferrer" class="btn w-100 py-2.5 rounded-pill fw-bold shadow-sm text-white d-flex align-items-center justify-content-center gap-2" style="font-size:0.88rem; background:linear-gradient(135deg, #059669 0%, #047857 100%);">
+                <i class="fas fa-calendar-check"></i> Launch TriHub Booking App
+              </a>
+              <div class="d-flex gap-2">
+                <a href="https://slots.trihubtechnologies.com/explore" target="_blank" rel="noopener noreferrer" class="btn btn-outline-success w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.78rem;">
+                  <i class="fas fa-location-dot me-1"></i> Find Shops
+                </a>
+                <a href="https://slots.trihubtechnologies.com/book/test-shop" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary w-50 py-1.5 rounded-pill fw-semibold" style="font-size:0.78rem;">
+                  <i class="fas fa-play-circle me-1"></i> Live Demo
+                </a>
+              </div>
+              <a href="https://slots.trihubtechnologies.com/dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark w-100 py-1.5 rounded-pill fw-semibold" style="font-size:0.78rem;">
+                <i class="fas fa-store me-1"></i> Create Free Shop Booking Link
+              </a>
+              <div class="text-center mt-1">
+                <a href="https://wa.me/916374569225?text=Hello%20TriHub%20Technologies%2C%20I%20want%20a%20TriHub%20Booking%20link%20for%20my%20shop" target="_blank" rel="noopener noreferrer" class="text-decoration-none" style="font-size:0.78rem; color:var(--royal-blue); font-weight:600;">
+                  <i class="fab fa-whatsapp text-success me-1"></i> Shop Owner Help (+91 63745 69225) &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: TriHub Billing CRM -->
+        <div class="col-lg-4 col-md-12" data-aos="fade-up" data-aos-delay="160">
+          <div class="product-hero-card">
+            <div>
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-3 flex-wrap">
+                <span class="badge bg-primary" style="font-size:0.72rem;padding:5px 10px;">SaaS Product</span>
+                <span class="badge bg-warning-subtle text-dark border border-warning-subtle fw-semibold px-2 py-1" style="font-size:0.7rem;"><i class="fas fa-hammer me-1 text-warning"></i> Under Development</span>
+              </div>
+              <h3 style="font-size:1.28rem;font-weight:800;color:var(--black);margin-bottom:8px;">
+                TriHub Billing <span style="color:var(--royal-blue)">CRM Software</span>
+              </h3>
+              <p style="font-size:0.87rem;color:var(--gray);line-height:1.6;margin-bottom:16px;">
+                All-in-one smart billing, inventory management, vendor tracking, and team collaboration software built for retail, distribution, and commercial businesses.
+              </p>
+              <div class="row g-2 mb-4 font-monospace" style="font-size:0.76rem;">
+                <div class="col-6"><i class="fas fa-check text-primary me-1"></i> GST/Non-GST Invoices</div>
+                <div class="col-6"><i class="fas fa-check text-primary me-1"></i> Live Stock Inventory</div>
+                <div class="col-6"><i class="fas fa-check text-primary me-1"></i> Vendor &amp; Customer Ledgers</div>
+                <div class="col-6"><i class="fas fa-check text-primary me-1"></i> 7 Detailed P&amp;L Reports</div>
+              </div>
+            </div>
+            <div class="d-flex flex-column gap-2">
+              <button type="button" class="btn btn-light border w-100 py-2.5 rounded-pill fw-bold text-secondary" style="background:#f1f5f9;border-color:#cbd5e1;cursor:not-allowed;font-size:0.88rem;" disabled>
+                <i class="fas fa-tools me-2 text-warning"></i> In Development — Launching Soon
+              </button>
+              <div class="text-center mt-1">
+                <a href="#contact" class="text-decoration-none text-muted" style="font-size:0.8rem;">
+                  <i class="fas fa-bell me-1 text-primary"></i> Interested in early access? Join waitlist &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       </div>
     </section>
@@ -3365,6 +3433,7 @@
                     <option>Web Application</option>
                     <option>TriHub Billing CRM</option>
                     <option>TriHubPay Recharge Gateway</option>
+                    <option>TriHub Booking (Shop Appointment App)</option>
                     <option>Mobile App Development</option>
                     <option>WhatsApp Business Automation</option>
                     <option>Digital Marketing</option>
@@ -3493,8 +3562,9 @@
           <div class="col-lg-3 col-md-6 col-6">
             <p class="footer-heading">Products & Services</p>
             <ul class="footer-links">
+              <li><a href="https://pay.trihubtechnologies.com" target="_blank" rel="noopener"><i class="fas fa-chevron-right text-success" aria-hidden="true"></i> TriHubPay Platform <span class="badge bg-success text-white ms-1" style="font-size:0.6rem;">Live App</span></a></li>
+              <li><a href="https://slots.trihubtechnologies.com" target="_blank" rel="noopener"><i class="fas fa-chevron-right text-success" aria-hidden="true"></i> TriHub Booking <span class="badge bg-success text-white ms-1" style="font-size:0.6rem;">Live App</span></a></li>
               <li><a href="#products"><i class="fas fa-chevron-right text-warning" aria-hidden="true"></i> TriHub CRM Software <span class="badge bg-warning-subtle text-dark border border-warning ms-1" style="font-size:0.6rem;">In Dev</span></a></li>
-              <li><a href="#products"><i class="fas fa-chevron-right text-success" aria-hidden="true"></i> TriHubPay Platform <span class="badge bg-success text-white ms-1" style="font-size:0.6rem;">Live App</span></a></li>
               <li><a href="#services"><i class="fas fa-chevron-right" aria-hidden="true"></i> Website Development</a></li>
               <li><a href="#services"><i class="fas fa-chevron-right" aria-hidden="true"></i> Web Applications</a></li>
               <li><a href="#services"><i class="fas fa-chevron-right" aria-hidden="true"></i> Mobile App Dev</a></li>
