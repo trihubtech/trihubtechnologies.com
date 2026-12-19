@@ -67,7 +67,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- AOS Animations -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
 
   <!-- Master Schema.org Graph: SEO, GEO (Multi-Region / Global) & AEO (AI Answers) -->
   <script type="application/ld+json">
@@ -442,6 +442,13 @@
 
     section {
       padding: 90px 0;
+    }
+
+    /* Fail-safe: never leave [data-aos] elements hidden on mobile or when AOS CDN lags/blocks */
+    body:not(.aos-ready) [data-aos] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
     }
 
     .section-label {
@@ -2229,7 +2236,7 @@
       <div class="row align-items-center g-5">
 
         <!-- Left content -->
-        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="800">
+        <div class="col-lg-6">
           <!-- Dual Status & MSME Trust Badge -->
           <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
             <div class="hero-badge" role="status">
@@ -2291,8 +2298,7 @@
         </div>
 
         <!-- Right visual card -->
-        <div class="col-lg-6 d-flex justify-content-center" data-aos="fade-left" data-aos-duration="800"
-          data-aos-delay="200">
+        <div class="col-lg-6 d-flex justify-content-center">
           <div class="hero-visual" style="max-width:420px; width:100%;">
 
             <!-- Float card top-right -->
@@ -3646,7 +3652,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- AOS -->
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 
   <script>
     /* ============================================================
@@ -3654,13 +3660,20 @@
     ============================================================ */
     document.addEventListener('DOMContentLoaded', () => {
 
-      /* ---------- AOS Init ---------- */
-      AOS.init({
-        once: true,
-        offset: 80,
-        duration: 650,
-        easing: 'ease-out-cubic',
-      });
+      /* ---------- AOS Init (desktop only, guarded so mobile/slow CDNs never show blank) ---------- */
+      try {
+        if (window.innerWidth >= 992 && typeof AOS !== 'undefined') {
+          document.body.classList.add('aos-ready');
+          AOS.init({
+            once: true,
+            offset: 80,
+            duration: 650,
+            easing: 'ease-out-cubic',
+          });
+        }
+      } catch (e) {
+        document.body.classList.remove('aos-ready');
+      }
 
       /* ---------- Dynamic copyright year ---------- */
       const yearEl = document.getElementById('footerYear');
