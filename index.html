@@ -772,10 +772,17 @@
       gap: 8px;
     }
 
-    .btn-outline-custom:hover {
+    .btn-outline-custom:hover,
+    .btn-outline-custom:focus-visible {
       background: var(--royal-blue);
-      color: #fff;
+      border-color: var(--royal-blue) !important;
+      color: #fff !important;
       transform: translateY(-2px);
+    }
+
+    .btn-outline-custom:hover i,
+    .btn-outline-custom:focus-visible i {
+      color: #fff !important;
     }
 
     .hero-stats {
